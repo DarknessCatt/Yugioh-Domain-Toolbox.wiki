@@ -3,3 +3,4 @@ At this wiki, you will find information about where to download, how to use, cav
 [[Quickstart Guide]]
 
 Information:
+* [[Card's Password]]
