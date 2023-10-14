@@ -4,3 +4,4 @@ At this wiki, you will find information about where to download, how to use, cav
 
 Information:
 * [[Card's Password]]
+* [[Using the Domain]]
