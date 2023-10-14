@@ -6,3 +6,5 @@ Information:
 * [[Card's Password]]
 * [[Using the Domain]]
 * [[Frequently Asked Questions (FAQ)]]
+
+[[Credits]]
