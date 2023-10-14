@@ -6,4 +6,4 @@ There are a few ways to find it, but by far the easiest is through [Yugipedia](h
 1. Find the card you desire in the wiki.
 2. In the card's information, there should be a field called "password":
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/e86e0645-1b17-456d-b7b5-d5368860957c)
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/26ea11c2-9f9c-4d85-9f29-3e94ea05111d)
