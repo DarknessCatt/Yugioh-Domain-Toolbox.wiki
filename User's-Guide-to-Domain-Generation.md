@@ -1,1 +1,0 @@
-At this page, you will find information about where to download, how to use, caveats and FAQ related to the YGODomainGenerator.
