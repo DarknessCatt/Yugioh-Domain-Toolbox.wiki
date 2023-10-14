@@ -11,21 +11,20 @@
 
 5. Your DM's domain information show be displayed. 
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/7c8d1447-7c69-47f8-9ffb-044fcbaacd8c)
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/fba0af8c-f437-4534-9141-5a107926f92c)
 
 6. Optional: Remove spell and trap cards from the domain by selecting "Domain (won't include spell/traps)" in the first dropdown.
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/a98b7324-9f78-447c-b3e7-c18f847d3e01)
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/8b9d7d1d-c423-4bf5-a414-81d136e6a0e0)
 
 7. Select to which format the Domain will be exported to in the second dropdown:
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/846404de-a498-4f86-8b65-2d8ef46977f8)
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/b064d50b-a9d0-4e5b-b842-7d6afee114d4)
 
 8. Click the "Generate Domain" button. after finished, it should show a message under it:
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/196b8902-da26-4441-af9a-24521dc28562)
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/39545f0c-ee21-4416-93b2-276564998e1a)
 
 9. You can find the files in the same folder as the exe.
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/d87a2c88-4723-4b50-af60-8689ca08b27f)
-
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/0ba82f1b-06a8-4d76-8cb0-4be152fd224c)
