@@ -5,7 +5,7 @@
 
 ![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/35d792ee-3f0a-486b-8077-c398d82d601b)
 
-4. Input your Deckmaster's id / passcode / password in the provided field.
+4. Input your [[Deckmaster's id / passcode / password|Card's Password]] in the provided field.
 
 ![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/f1509636-5d5a-4ee5-8f30-68e0404815fc)
 
