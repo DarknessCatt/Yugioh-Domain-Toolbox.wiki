@@ -1,7 +1,7 @@
 1. [Download the lastest release.](https://github.com/DarknessCatt/YGODomainGenerator/releases)
 2. Run the exe.
     * Windows will most likely mark the program as dangerous, since it's an exe downloaded from the internet. ([reference](https://learn.microsoft.com/en-us/answers/questions/407583/windows-defender-blocking-my-app)) 
-3. Wait for it to finish downloading the files:
+3. Wait for it to finish downloading / updating the files:
 
 ![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/35d792ee-3f0a-486b-8077-c398d82d601b)
 
