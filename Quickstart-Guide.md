@@ -28,3 +28,5 @@
 9. You can find the files in the same folder as the exe.
 
 ![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/0ba82f1b-06a8-4d76-8cb0-4be152fd224c)
+
+Check [Using the Domain to see how to use these files](https://github.com/DarknessCatt/YGODomainGenerator/wiki/Using-the-Domain)
