@@ -7,15 +7,26 @@ You can find the [latest release here](https://github.com/DarknessCatt/YGODomain
     * Keep in mind that Windows may mark the program as dangerous, since it's an exe downloaded from the internet ([more information](https://learn.microsoft.com/en-us/answers/questions/407583/windows-defender-blocking-my-app)).
 * While there's no executable version for OSX or Linux, you may download the source code and run the program using [python](https://www.python.org/downloads/release/python-3119/).
 
-# Tools
+# General Interface
 
-This program comes with 3 tools, each with the purpose of helping you during your Domain Deckbuilding:
+## Context Interface
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/8b06a26f-216e-4dcb-b2f9-d62a3d7643ca)
 
-* [[ [Tools] Domain Generator ]]: The namesake of the program, the generator provides retrieves all information (attributes, types...) belonging to a monster's domain. It can also generate files with all monsters within this domain: [[Using Domain Generator files]].
+Opens up during the startup of the program and provides some context information about tasks being performed. Most of the time you can ignore it, but closing this window will close the executable.
+
+## User Interface
+![DomainGen](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/4515cdde-7c63-4c20-a8b5-b39fbe6d170c)
+
+The graphical interface you will be using for acessing each one of the tools. In the image, two key elements are highlighted:
+1. The current version of the program.
+2. The tabs for each utility. Clicking in one will change the current tool being used.
+
+More detailed information for each tab is acessible in their respective pages:
+* [[ [Tools] Domain Generator ]]: The namesake of the program, the generator provides retrieves all information (attributes, types...) belonging to a monster's domain. It can also generate files with all monsters within this domain: [[ [Util] Using Domain Generator files ]].
 * [[ [Tools] Deck Validator ]]: Verifies if your deck is legal in Domain Format.
 * [[ [Tools] Reverse Domain Checker ]]: Returns all monsters whose domain contains all cards from a given list.
 
-Extra Information:
+# More information:
 * [[ [Util] Card's Password ]]
 * [[ [Util] Frequently Asked Questions (FAQ) ]]
 
