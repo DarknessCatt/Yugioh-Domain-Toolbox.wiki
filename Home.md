@@ -22,7 +22,7 @@ The graphical interface you will be using for acessing each one of the tools. In
 2. The tabs for each utility. Clicking in one will change the current tool being used.
 
 More detailed information for each tab is acessible in their respective pages:
-* [[ [Tools] Domain Generator ]]: The namesake of the program, the generator provides retrieves all information (attributes, types...) belonging to a monster's domain. It can also generate files with all monsters within this domain: [[ [Util] Using Domain Generator files ]].
+* [[ [Tools] Domain Generator ]]: The namesake of the program, the generator provides retrieves all information (attributes, types...) belonging to a monster's domain. It can also generate files with all monsters within this domain.
 * [[ [Tools] Deck Validator ]]: Verifies if your deck is legal in Domain Format.
 * [[ [Tools] Reverse Domain Checker ]]: Returns all monsters whose domain contains all cards from a given list.
 
