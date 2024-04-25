@@ -26,7 +26,7 @@ More detailed information for each tab is acessible in their respective pages:
 * [[ [Tools] Deck Validator ]]: Verifies if your deck is legal in Domain Format.
 * [[ [Tools] Reverse Domain Checker ]]: Returns all monsters whose domain contains all cards from a given list.
 
-# More information:
+# More information
 * [[ [Util] Card's Password ]]
 * [[ [Util] Frequently Asked Questions (FAQ) ]]
 
