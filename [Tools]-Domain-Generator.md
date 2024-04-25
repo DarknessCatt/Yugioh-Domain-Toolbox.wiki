@@ -21,4 +21,4 @@
 6. A message should appear in the tool log informing you that the list was sucessfully exported.
 7. All files can be found in the same folder as the executable.
 
-![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/1a9d67ca-9c56-42b1-bdfe-bb6e0c6005a0)
+![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/54736122-f304-4a1a-bbc4-bd6ec20ebf1c)
