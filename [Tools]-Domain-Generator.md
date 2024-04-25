@@ -51,7 +51,7 @@ This file can be imported into your collection inside [YGOProDeck](https://ygopr
 ![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/07731dde-df51-4201-898b-bf2a8f71cdb5)
 
 6. There will be most liked skipped imports. It's fine, just scroll down to the button and click "Reload Page":
-    * More info about the skipped imports can be found on [[Frequently Asked Questions (FAQ)]]
+    * More info about the skipped imports can be found on [[ [Util] Frequently Asked Questions (FAQ) ]]
 
 ![image](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/90ae9cd4-cfd3-43b4-a2bc-a0bc6051e375)
 
