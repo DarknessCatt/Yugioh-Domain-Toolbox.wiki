@@ -12,11 +12,11 @@ You can find the [latest release here](https://github.com/DarknessCatt/YGODomain
 This program comes with 3 tools, each with the purpose of helping you during your Domain Deckbuilding:
 
 * [[ [Tools] Domain Generator ]]: The namesake of the program, the generator provides retrieves all information (attributes, types...) belonging to a monster's domain. It can also generate files with all monsters within this domain: [[Using Domain Generator files]].
-* [[Deck Validator]]: Verifies if your deck is legal in Domain Format.
-* [[Reverse Domain Checker]]: Returns all monsters whose domain contains all cards from a given list.
+* [[ [Tools] Deck Validator ]]: Verifies if your deck is legal in Domain Format.
+* [[ [Tools] Reverse Domain Checker ]]: Returns all monsters whose domain contains all cards from a given list.
 
 Extra Information:
-* [[Card's Password]]
-* [[Frequently Asked Questions (FAQ)]]
+* [[ [Util] Card's Password ]]
+* [[ [Util] Frequently Asked Questions (FAQ) ]]
 
 [[Credits]]
