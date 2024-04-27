@@ -7,3 +7,7 @@ This tool can be used to find a valid deck master for a provided list of monster
 3. Output log: here's where the list of valid DMs will appear.
 
 # Step by Step
+1. Paste your YDKE url in the first field.
+2. Press the "Search" button.
+    1. Your YDKE will disappear at this point. This is normal.
+3. The result should appear in the output log after a few moments.
