@@ -28,6 +28,7 @@ More detailed information for each tab is acessible in their respective pages:
 
 # More information
 * [[ [Util] Card's Password ]]
+* [[ [Util] Getting a YDKE url ]]
 * [[ [Util] Frequently Asked Questions (FAQ) ]]
 
 [[Credits]]
