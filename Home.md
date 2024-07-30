@@ -15,7 +15,7 @@ You can find the [latest release here](https://github.com/DarknessCatt/Yugioh-Do
 Opens up during the startup of the program and provides some context information about tasks being performed. Most of the time you can ignore it, but closing this window will close the executable.
 
 ## User Interface
-![DomainGen](https://github.com/DarknessCatt/Yugioh-Domain-Toolbox/assets/29317539/4515cdde-7c63-4c20-a8b5-b39fbe6d170c)
+![main](https://github.com/user-attachments/assets/532abe16-509d-4bb1-a4d2-70c0c816dd0d)
 
 The graphical interface you will be using for acessing each one of the tools. In the image, two key elements are highlighted:
 1. The current version of the program.
