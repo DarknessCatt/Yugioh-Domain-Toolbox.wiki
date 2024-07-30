@@ -1,11 +1,15 @@
 # Overview
-![DomainGen](https://github.com/DarknessCatt/YGODomainGenerator/assets/29317539/a13f5e49-0033-4fd0-9af9-fb932c6d81cb)
+![generator](https://github.com/user-attachments/assets/7ccd5b0a-3866-4003-b820-4433a330bba3)
 
-1. Field where you input your deckmaster's [[ [Util] Card's Password ]].
+1. Field where you input your deckmaster's name or [[ [Util] Card's Password ]].
 2. Domain information: This should contain all available attributes, types, archetypes, specific attack and defense, and named cards within your deckmaster's domain.
 3. Domain export options: Configure how the tool will export the domain (more information on next section).
 4. Generate domain button.
 5. Tool log: Prints text whenever the domain is successfully exported,
+
+![dropdown](https://github.com/user-attachments/assets/dc0949b3-adf2-4434-9379-b341f95732d2)
+
+6. The name dropdown will appear as you start typing on the input field. On it, you can use your mouse, scrolling up/down and double clicking the option, or use the keyboard's up/down arrows with right or enter to select an entry. 
 
 # Step by Step
 1. Input your [[ [Util] Card's Password ]] in the text field.
